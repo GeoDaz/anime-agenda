@@ -2,6 +2,7 @@
   "name": "anime-agenda",
   "version": "0.1.0",
   "private": true,
+  "packageManager": "pnpm@11.4.0",
   "description": "Agenda hebdomadaire des sorties d'animes et series sur les plateformes FR (PWA)",
   "scripts": {
     "dev": "next dev",

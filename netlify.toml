@@ -10,7 +10,7 @@
 # son plugin de runtime, qui échoue sur un export statique.
 
 [build]
-  command = "npm run build"
+  command = "pnpm run build"
   publish = "out"
 
 [build.environment]

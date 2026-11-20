@@ -7,10 +7,10 @@ Pas d'application mobile, pas de store, pas de backend : un export statique Next
 sur l'écran d'accueil du téléphone.
 
 ```bash
-npm install
-npm run icons     # génère les icônes PNG de la PWA
-npm run dev       # http://localhost:3000
-npm run build     # export statique dans out/
+pnpm install
+pnpm run icons    # génère les icônes PNG de la PWA
+pnpm run dev      # http://localhost:3000
+pnpm run build    # export statique dans out/
 ```
 
 Le serveur de dev affiche aussi une URL réseau (`http://192.168.x.x:3000`) : c'est le moyen le plus
@@ -309,7 +309,7 @@ téléphone ou de vider le cache du navigateur.
 
 ## Déploiement
 
-`npm run build` produit `out/`, un site purement statique déployable n'importe où (Vercel, Netlify,
+`pnpm run build` produit `out/`, un site purement statique déployable n'importe où (Vercel, Netlify,
 GitHub Pages, Cloudflare Pages). Une seule contrainte : **HTTPS**, sans quoi le service worker ne
 s'enregistre pas et la PWA ne s'installe pas.
 

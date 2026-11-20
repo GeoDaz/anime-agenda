@@ -4,7 +4,7 @@
  * Un vrai PNG est indispensable : iOS ignore les icones SVG du manifest, et une
  * PWA sans icone valide ne s'installe pas proprement sur l'ecran d'accueil.
  *
- *   npm run icons
+ *   pnpm run icons
  */
 
 import { mkdir, writeFile } from 'node:fs/promises';
